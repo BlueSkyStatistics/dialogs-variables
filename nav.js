@@ -6,12 +6,19 @@ const nav = {
             "id": "menu-variables-box-cox",
             "icon": "icon-gaussian-function",
             "children": [
-                "./addRemoveBoxCoxLambda",
                 "./nonNormalBoxCoxTransform",
+				"./inverseBoxCoxTransform",
                 "./inspectBoxCoxLambda",
-                "./inverseBoxCoxTransform"
+                "./addRemoveBoxCoxLambda"				
             ]
-        },
+        },     
+		{
+            "id": "menu-variables-johnson",
+            "icon": "icon-gaussian-function",
+            "children": [
+  
+            ]			
+		},		
         {
             "id": "menu-variables-compute",
             "icon": "icon-calculator",
@@ -28,9 +35,10 @@ const nav = {
             "id": "menu-variables-convert",
             "icon": "icon-exchange",
             "children": [
-                "./convertDateToString",
-                "./convertStringToDate",
+				"./convertStringToDate",
                 "./convertStringToDateTime",
+				"./convertDateToString",
+				"./convertNumericToDate",
                 "./convertToFactor",
                 "./ConvertToOrdinal"
             ]
