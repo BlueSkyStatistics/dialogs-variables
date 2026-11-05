@@ -2,17 +2,7 @@ const nav = {
     "id": "menu-variables",
     "buttons": [
         "./binNumericVariables",
-        {
-            "id": "menu-variables-box-cox",
-            "icon": "icon-gaussian-function",
-            "children": [
-                "./nonNormalBoxCoxTransform",
-				"./inverseBoxCoxTransform",
-                "./inspectBoxCoxLambda",
-                "./addRemoveBoxCoxLambda"				
-            ]
-        },     
-		{
+	{
             "id": "menu-variables-johnson",
             "icon": "icon-gaussian-function",
             "children": [
