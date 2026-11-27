@@ -86,7 +86,7 @@ require(MASS)
                     required: false,
                     //filter: "String|Numeric|Logical|Ordinal|Nominal|Scale",
 					filter: "Numeric|Scale",
-					style: "mt-1 ml-3",
+					style: "mt-1 ms-3",
                     extraction: "NoPrefix",
                 }), r: ['{{ var | safe}}']
             },
